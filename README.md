@@ -1,4 +1,3 @@
-# AlWaris
 # Hi, I'm Al Waris Alekozai
 
 **Computer Science Student (BCS) @ CSU East Bay | DevOps Certified | BBA Graduate**
